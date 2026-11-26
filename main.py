@@ -9,11 +9,12 @@ $MAKEFUN_OUTPUT_DIR (default /output), never into the repo.
 
 import os
 
-# The line: the human asked for "like a human", then asked to remove
-# every sign a human wrote it. The twist lands in the last words,
-# "a human wrote it", flipping the request against itself.
-# Line length: 104 characters, within the 1-200 gate. No em dash.
-LINE = "You asked me to write it 'like a human'. I did. Then you asked me to remove every sign a human wrote it."
+# The line: the human writes "just fix it" as if the bug already signed
+# a confession and only needs collecting. The twist lands in the last
+# words, "only need to collect it", flipping the lazy prompt back on
+# its sender. Candidate 3, self-deprecating.
+# Line length: 87 characters, within the 1-200 gate. No em dash.
+LINE = "You write 'just fix it' like the bug signed a confession and I only need to collect it."
 
 
 def main() -> None:
